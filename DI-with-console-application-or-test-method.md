@@ -1,3 +1,5 @@
+### Example: 
+
 ```c#
 private ServiceProvider ServiceCollections()
         {
@@ -18,3 +20,6 @@ private ServiceProvider ServiceCollections()
 
         }
 ```
+
+### DI :
+Read more about DI container [here](https://stackoverflow.com/questions/62489732/blazor-which-is-better-inject-or-cascading-value/62502222#62502222)
