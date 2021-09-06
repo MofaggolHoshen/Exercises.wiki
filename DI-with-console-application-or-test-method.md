@@ -14,6 +14,8 @@ private ServiceProvider ServiceCollections()
            .AddTransient<TwOneService>()
            .AddScoped<StartupService>()
            .AddSingleton<IConfiguration>(Configuration)
+           .AddHttpContextAccessor()
+           .AddLogging()
            .BuildServiceProvider();
 
     return serviceProvider;
