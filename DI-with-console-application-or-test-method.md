@@ -19,7 +19,7 @@ private ServiceProvider ServiceCollections()
            {
                IHttpContextAccessor httpContextAccessor = new HttpContextAccessor();
                httpContextAccessor.HttpContext = new DefaultHttpContext();
-               httpContextAccessor.HttpContext.Request.Headers.Add("ocp-apim-subscription-key", ocpApimSubscriptionKey);
+               httpContextAccessor.HttpContext.Request.Headers.Add("key", ocpApimSubscriptionKey);
                return httpContextAccessor;
            })
           //.AddHttpClient()
