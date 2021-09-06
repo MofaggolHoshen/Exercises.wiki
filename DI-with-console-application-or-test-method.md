@@ -14,7 +14,15 @@ private ServiceProvider ServiceCollections()
            .AddTransient<TwOneService>()
            .AddScoped<StartupService>()
            .AddSingleton<IConfiguration>(Configuration)
-           .AddHttpContextAccessor()
+           //.AddHttpContextAccessor()
+          .AddTransient<IHttpContextAccessor>((sp) =>
+           {
+               IHttpContextAccessor httpContextAccessor = new HttpContextAccessor();
+               httpContextAccessor.HttpContext = new DefaultHttpContext();
+               httpContextAccessor.HttpContext.Request.Headers.Add("ocp-apim-subscription-key", ocpApimSubscriptionKey);
+               return httpContextAccessor;
+           })
+          //.AddHttpClient()
            .AddLogging()
            .BuildServiceProvider();
 
