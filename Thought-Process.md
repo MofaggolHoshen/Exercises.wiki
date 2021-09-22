@@ -31,3 +31,21 @@ private ServiceProvider ServiceCollections()
 ```
 
 Read more about DI container [here](https://stackoverflow.com/questions/62489732/blazor-which-is-better-inject-or-cascading-value/62502222#62502222)
+
+### Rest API File Upload
+
+```C#
+[HttpPost("file")]
+public async Task<IActionResult> Upload([FromForm]DocumentDto documentDto)
+ {
+    return Ok();
+ }
+```
+```C#
+public class DocumentDto
+ {
+    public Guid Id { get; set; }
+    public string FileName { get; set; }
+    public IFormFile File { get; set; }
+ }
+```
