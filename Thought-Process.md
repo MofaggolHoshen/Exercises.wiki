@@ -49,4 +49,7 @@ public class DocumentDto
     public IFormFile File { get; set; }
  }
 ```
-Postman:
+Postman Request:
+
+Header should be 'Content-Type : multipart/form-data'.
+![Postman request](https://github.com/MofaggolHoshen/Exercises/blob/master/Pictures/FileUploadPostmanRequest.png)
