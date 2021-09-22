@@ -49,3 +49,4 @@ public class DocumentDto
     public IFormFile File { get; set; }
  }
 ```
+Postman:
