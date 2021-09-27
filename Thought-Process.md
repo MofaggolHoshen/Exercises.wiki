@@ -53,3 +53,6 @@ Postman Request:
 
 Header should be 'Content-Type : multipart/form-data'.
 ![Postman request](https://github.com/MofaggolHoshen/Exercises/blob/master/Pictures/FileUploadPostmanRequest.png)
+
+### Class Property using Reflect 
+
