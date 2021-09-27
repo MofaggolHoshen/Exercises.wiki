@@ -1,4 +1,4 @@
-### DI with Console 
+## DI with Console 
 
 ```C#
 private ServiceProvider ServiceCollections()
@@ -29,7 +29,7 @@ private ServiceProvider ServiceCollections()
     return serviceProvider;
 }
 ```
-
+### DI Container
 Read more about DI container [here](https://stackoverflow.com/questions/62489732/blazor-which-is-better-inject-or-cascading-value/62502222#62502222)
 
 ### Rest API File Upload
@@ -54,5 +54,5 @@ Postman Request:
 Header should be 'Content-Type : multipart/form-data'.
 ![Postman request](https://github.com/MofaggolHoshen/Exercises/blob/master/Pictures/FileUploadPostmanRequest.png)
 
-### Class Property using Reflect 
+## Class Property using Reflect 
 
