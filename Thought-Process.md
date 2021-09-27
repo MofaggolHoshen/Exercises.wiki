@@ -1,4 +1,4 @@
-## DI with Console 
+### DI with Console 
 
 ```C#
 private ServiceProvider ServiceCollections()
@@ -29,7 +29,7 @@ private ServiceProvider ServiceCollections()
     return serviceProvider;
 }
 ```
-### DI Container
+#### DI Container
 Read more about DI container [here](https://stackoverflow.com/questions/62489732/blazor-which-is-better-inject-or-cascading-value/62502222#62502222)
 
 ### Rest API File Upload
@@ -54,5 +54,17 @@ Postman Request:
 Header should be 'Content-Type : multipart/form-data'.
 ![Postman request](https://github.com/MofaggolHoshen/Exercises/blob/master/Pictures/FileUploadPostmanRequest.png)
 
-## Class Property using Reflect 
+### Read Class Property using Reflect (Field, Property and so on)
+#### Fields
 
+```c#
+// Specifies the class.
+        Type t = typeof(System.IO.BufferedStream);
+        Console.WriteLine("Listing all the members (public and non public) of the {0} type", t);
+
+        // Lists static fields first.
+        FieldInfo[] fi = t.GetFields(BindingFlags.Static |
+            BindingFlags.NonPublic | BindingFlags.Public);
+```
+#### Reflect 
+Read more about reflect [here ](https://docs.microsoft.com/en-us/dotnet/framework/reflection-and-codedom/viewing-type-information)
