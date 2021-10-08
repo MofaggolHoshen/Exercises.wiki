@@ -70,7 +70,6 @@ Header should be 'Content-Type : multipart/form-data'.
 Read more about reflect [here ](https://docs.microsoft.com/en-us/dotnet/framework/reflection-and-codedom/viewing-type-information)
 
 ### DDL with AJAX Call
-#### Code
 ```JavaScript
 <script type="text/javascript">
 
