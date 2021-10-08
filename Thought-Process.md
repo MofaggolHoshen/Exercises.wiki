@@ -1,4 +1,4 @@
-#### DI with Console 
+### DI with Console 
 
 ```C#
 private ServiceProvider ServiceCollections()
@@ -29,10 +29,10 @@ private ServiceProvider ServiceCollections()
     return serviceProvider;
 }
 ```
-##### DI Container
+#### DI Container
 Read more about DI container [here](https://stackoverflow.com/questions/62489732/blazor-which-is-better-inject-or-cascading-value/62502222#62502222)
 
-#### Rest API File Upload
+### Rest API File Upload
 
 ```C#
 [HttpPost("file")]
@@ -54,8 +54,8 @@ Postman Request:
 Header should be 'Content-Type : multipart/form-data'.
 ![Postman request](https://github.com/MofaggolHoshen/Exercises/blob/master/Pictures/FileUploadPostmanRequest.png)
 
-#### Read Class Property using Reflect (Field, Property and so on)
-##### Fields
+### Read Class Property
+#### Fields
 
 ```c#
 // Specifies the class.
@@ -66,11 +66,11 @@ Header should be 'Content-Type : multipart/form-data'.
         FieldInfo[] fi = t.GetFields(BindingFlags.Static |
             BindingFlags.NonPublic | BindingFlags.Public);
 ```
-##### Reflect 
+#### Reflect 
 Read more about reflect [here ](https://docs.microsoft.com/en-us/dotnet/framework/reflection-and-codedom/viewing-type-information)
 
-#### DDL with AJAX Call
-##### Code
+### DDL with AJAX Call
+#### Code
 ```JavaScript
 <script type="text/javascript">
 
