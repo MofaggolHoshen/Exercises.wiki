@@ -1,9 +1,12 @@
 ### Deploy to IIS
 #### .Net 5 Web app
 
-Build pipeline: 
+We need to follow two steps   
+  Step 1: Create build pipeline with yml or clasic (UI) in Azure   
+  Step 2: Create release pipeline
 
-```
+Step 1: Create yml file
+```yml
 # ASP.NET Core (.NET Framework)
 # Build and test ASP.NET Core projects targeting the full .NET Framework.
 # Add steps that publish symbols, save build artifacts, and more:
@@ -26,6 +29,7 @@ steps:
   inputs:
     restoreSolution: '$(solution)'
 
+# Publish will build first, we don't need build command
 - task: DotNetCoreCLI@2
   inputs:
     command: publish
@@ -38,3 +42,7 @@ steps:
     PathtoPublish: '$(Build.ArtifactStagingDirectory)'
     ArtifactName: 'drop'
 ```
+Read more about yml file for [.Net 5](https://docs.microsoft.com/azure/devops/pipelines/languages/dotnet-core) [here](https://docs.microsoft.com/en-us/azure/devops/pipelines/apps/cd/deploy-webdeploy-iis-deploygroups?view=azure-devops)
+
+Step 2: Create release pipeline   
+* Create Deployment Group
