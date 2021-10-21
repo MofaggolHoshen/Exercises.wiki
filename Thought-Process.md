@@ -111,5 +111,4 @@ $(document).ready(function () {
 </script>
 ```
 
-### VS Code from CMD
-Visual Studio Code lunch from [command-line tool](https://code.visualstudio.com/docs/editor/command-line#_launching-from-command-line), read more about VS Code CLI [here](https://code.visualstudio.com/docs/editor/command-line) 
+### [VS Code from CMD](https://github.com/MofaggolHoshen/Exercises/tree/master/ThinkThrough/VSCodeTricsTrips#open-vs-code-from-cli)
