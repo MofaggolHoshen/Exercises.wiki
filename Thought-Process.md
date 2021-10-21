@@ -111,4 +111,4 @@ $(document).ready(function () {
 </script>
 ```
 
-### [VS Code from CMD](https://github.com/MofaggolHoshen/Exercises/tree/master/ThinkThrough/VSCodeTricsTrips#open-vs-code-from-cli)
+### [Open VS Code from CLI](https://github.com/MofaggolHoshen/Exercises/tree/master/ThinkThrough/VSCodeTricsTrips#open-vs-code-from-cli)
