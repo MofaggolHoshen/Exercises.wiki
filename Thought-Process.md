@@ -112,3 +112,4 @@ $(document).ready(function () {
 ```
 
 ### [Open VS Code from CLI](https://github.com/MofaggolHoshen/Exercises/tree/master/ThinkThrough/VSCodeTricsTrips#open-vs-code-from-cli)
+### [Nuget package debug](https://github.com/MofaggolHoshen/Exercises/blob/master/ThinkThrough/DebugNuGet/DebugNuGet.md)
